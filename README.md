@@ -109,7 +109,7 @@ flowchart LR
     H --> RH[RequestHandler]:::route
     RH --> RR[RouteRegistry]:::route
     RH --> CT[HelloController]:::app
-    RH --> AN[@RequestParam\n@GetMapping\n@RestController]:::anno
+    RH --> AN[Annotation Layer\nRequestParam\nGetMapping\nRestController]:::anno
     H --> RS[HttpResponse Builder]:::http
   end
 
